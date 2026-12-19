@@ -1,0 +1,4 @@
+# local tooling and large media (the walkthrough lives on the GitHub release)
+.agents/
+graphify-out/
+*.mp4
